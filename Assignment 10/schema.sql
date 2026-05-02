@@ -1,0 +1,16 @@
+CREATE DATABASE IF NOT EXISTS FoodDB;
+USE FoodDB;
+
+CREATE TABLE Restaurant (
+    Id INT PRIMARY KEY AUTO_INCREMENT,
+    Name VARCHAR(100),
+    Address VARCHAR(200)
+);
+
+CREATE TABLE MenuItem (
+    Id INT PRIMARY KEY AUTO_INCREMENT,
+    Name VARCHAR(100),
+    Price INT,
+    ResId INT,
+    FOREIGN KEY (ResId) REFERENCES Restaurant(Id)
+);

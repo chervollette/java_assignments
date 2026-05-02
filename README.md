@@ -1,1 +1,1 @@
-## this is java assignments folder
+## This is PIJ Lab assignments repository for 4th semester.
